@@ -1,0 +1,6 @@
+4 row(s), today 2026-12-01, warn 30d: 4 error(s), 1 warning(s)
+  WIDGET-A: error: expired: row 1: expiry 2026-01-01 is before 2026-12-01
+  WIDGET-B: warning: short-dated: row 2: expiry 2026-12-15 is within 30 day(s) of 2026-12-01
+  WIDGET-C: error: missing-lot: row 3: lot is empty
+  WIDGET-D: error: expired: row 4: expiry 2026-03-01 is before 2026-12-01
+  WIDGET-D: error: mfg-after-expiry: row 4: manufactured 2026-06-01 is after expiry 2026-03-01
